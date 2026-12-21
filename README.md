@@ -47,6 +47,8 @@ A one-page website built around real-time 3D food. Visitors watch the signature 
 
 ---
 
-> **Source code is private.** For hiring or client review, code access is available on request: DM [@cedarcode.lb](https://instagram.com/cedarcode.lb) or visit [cedarcodesite.com](https://cedarcodesite.com).
+> **Source code is private.** For hiring or client review, code access is available on request: DM [@codewithaliii](https://instagram.com/codewithaliii).
 
-© 2026 CedarCode. All rights reserved.
+Built by **Ali Ibrahim Khalifeh** · [@codewithaliii](https://instagram.com/codewithaliii)
+
+© 2026 Ali Ibrahim Khalifeh. All rights reserved.
